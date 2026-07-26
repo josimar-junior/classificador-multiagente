@@ -1,0 +1,28 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Python / Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# Banco e Dados / Containers
+pgdata/
+*.sqlite3
+*.log
+
+# Variáveis de Ambiente / Segredos
+.env
+.env.local
+*.pem
